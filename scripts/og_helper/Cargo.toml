@@ -1,0 +1,10 @@
+[package]
+name = "og_helper"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+hex = "0.4.3"
+ml-dsa = { version = "0.1.2", default-features = false, features = ["alloc"] }
+stellar-strkey = "=1.0.0"

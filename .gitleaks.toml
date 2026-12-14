@@ -1,0 +1,12 @@
+title = "OrbitGate Gitleaks Config"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Ignore gitignored build output directories during --no-git scans"
+paths = [
+    '''(^|/)target/''',
+    '''(^|/)node_modules/''',
+    '''(^|/)dist/''',
+]
